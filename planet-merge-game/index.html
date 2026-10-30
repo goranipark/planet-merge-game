@@ -3,8 +3,21 @@
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- viewport-fit=cover: 홈 화면 앱으로 열었을 때 아이폰 노치 영역까지 배경을 채움 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <title>천체 합치기 게임</title>
+    <meta name="description" content="태양계 천체를 합치며 크기 순서와 거리 순서를 배우는 초등 과학 게임" />
+
+    <!-- 홈 화면에 설치(PWA) — public/manifest.webmanifest, public/sw.js -->
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <meta name="theme-color" content="#0b0e1a" />
+    <!-- 아이폰·아이패드는 manifest 대신 아래 설정을 읽습니다 -->
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="천체 합치기" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link

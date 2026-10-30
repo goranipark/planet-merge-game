@@ -1,5 +1,7 @@
 // 화면 하단 저작권 / 출처 표기
 // 표기 이름이나 라이선스를 바꾸려면 아래 상수만 수정하면 됩니다.
+import InstallButton from './InstallButton'
+
 const HOLDER = 'Gorani_Park'
 const YEAR = 2026
 const LICENSE_NAME = 'CC BY-NC 4.0'
@@ -8,6 +10,7 @@ const LICENSE_URL = 'https://creativecommons.org/licenses/by-nc/4.0/deed.ko'
 function SiteFooter() {
   return (
     <footer className="site-footer">
+      <InstallButton />
       <p className="footer-copyright">
         © {YEAR} {HOLDER}. 초등 과학 &lsquo;태양계와 별&rsquo; 단원 수업용으로 만든
         교육 자료입니다.

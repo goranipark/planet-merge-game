@@ -293,12 +293,18 @@ function App() {
   return (
     <>
       <SpaceBackground />
+      {/* 휴대폰을 가로로 눕혔을 때만 보이는 안내 (보이고 숨기는 것은 App.css 에서) */}
+      <div className="rotate-hint" aria-hidden="true">
+        <span className="rotate-hint-icon">📱</span>
+        <p>휴대폰을 세로로 돌려 주세요</p>
+        <em>가로 화면은 너무 낮아서 병이 다 들어가지 않아요</em>
+      </div>
       <div id="game-page" className={started ? '' : 'is-starting'}>
         <header className="title-area">
           <h1>🌟 천체 합치기 게임</h1>
           {started && (
             <>
-              <p>마우스로 위치를 정하고 클릭하면 천체가 떨어져요. 같은 천체 둘이 만나면 더 큰 천체로 변신!</p>
+              <p>원하는 위치를 클릭(터치)하면 천체가 떨어져요. 같은 천체 둘이 만나면 더 큰 천체로 변신!</p>
               <button
                 type="button"
                 className="mode-chip"
