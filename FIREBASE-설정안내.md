@@ -6,7 +6,7 @@
 |---|---|
 | 프로젝트 ID | `planet-merge-game-gorani` |
 | 관리 콘솔 | https://console.firebase.google.com/project/planet-merge-game-gorani/firestore |
-| 소유 계정 | bio6734@gmail.com |
+| 소유 계정 | 선생님 개인 구글 계정 |
 | 데이터 위치 | 서울(asia-northeast3) |
 | 요금제 | 무료(Spark) |
 | 저장 항목 | 별명, 점수, 도달 천체, 시각 (이름·학번·반 없음) |
